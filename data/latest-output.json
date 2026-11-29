@@ -1,16 +1,16 @@
 {
-  "source_sitemap": "main",
+  "source_sitemap": "animals",
   "images": [
-    "https://masterdxf.com/double%20doors/WEBP/A53.webp",
-    "https://masterdxf.com/WALL%20PANEL/PNG/EAGLE.webp",
-    "https://masterdxf.com/door%20panel/1x/D130.webp",
-    "https://masterdxf.com/door%20panel/1x/D223.webp",
-    "https://masterdxf.com/door%20panel/1x/W8.webp"
+    "https://masterdxf.com/animals-files/WEBP/A00058.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00027.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00062.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00049.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00074.webp"
   ],
-  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/sonican-nostalgic-acoustic-30-seconds-454844.mp3",
-  "hook_text": "Give your workshop more possibilities. Explore a diverse collection of ready-to-use designs for your cutting machine.",
-  "description_facebook": "Give your workshop more possibilities. Explore a diverse collection of ready-to-use designs for your cutting machine.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/designs/free-crossing-palm-fronds-dxf-panel-for-cnc-gates\nhttps://masterdxf.com/designs/majestic-eagle-landing-dxf-cnc-laser-and-plasma-wall-art\nhttps://masterdxf.com/designs/majestic-imperial-peacock-filigree-border-accent-panel\nhttps://masterdxf.com/designs/layered-foliage-dxf-panel-for-botanical-wall-screens\nhttps://masterdxf.com/designs/modern-abstract-window-panel-dxf\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #3DDesignIdeas #DIY #SmallWorkshop #WeldingProjects #BuildSomething #LaserEngravingProjects #3DDesign",
-  "description_tiktok": "Give your workshop more possibilities. Explore a diverse collection of ready-to-use designs for your cutting machine.\n\nmasterdxf.com\n\n#DXF #FreeDXF #MasterDXF #PlasmaCuttingDesigns #MetalFabrication",
-  "description_instagram": "Give your workshop more possibilities. Explore a diverse collection of ready-to-use designs for your cutting machine.\n\nmasterdxf.com\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #3DDesignIdeas #DIY #SmallWorkshop #WeldingProjects #BuildSomething #LaserEngravingProjects #3DDesign",
-  "composition": "collage"
+  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/hitslab-phonk-tiktok-instagram-music-20-seconds-version-for-viral-videos-320451.mp3",
+  "hook_text": "Looking for cat, dog, or wildlife designs to cut? Here are 5 free DXF files to get you started.",
+  "description_facebook": "Looking for cat, dog, or wildlife designs to cut? Here are 5 free DXF files to get you started.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/animals/long-haired-kitten-tiny-tongue-dxf-vector\nhttps://masterdxf.com/animals/three-dolphins-in-circle-dxf-cut-file\nhttps://masterdxf.com/animals/lion-lying-down-flowing-mane-free-dxf\nhttps://masterdxf.com/animals/kaiju-dinosaur-swirl-body-dxf-laser-cut\nhttps://masterdxf.com/animals/cardinal-bird-on-twig-stencil-dxf-download\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #LaserCutter #AnimalCutFiles #FishingDecor #RusticDecor #PandaArt #LionHead #AnimalSilhouette",
+  "description_tiktok": "Looking for cat, dog, or wildlife designs to cut? Here are 5 free DXF files to get you started.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #Metalworking #DIYDecor",
+  "description_instagram": "Looking for cat, dog, or wildlife designs to cut? Here are 5 free DXF files to get you started.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #LaserCutter #AnimalCutFiles #FishingDecor #RusticDecor #PandaArt #LionHead #AnimalSilhouette",
+  "composition": "cards"
 }
