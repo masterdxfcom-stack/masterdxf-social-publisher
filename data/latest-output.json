@@ -1,16 +1,16 @@
 {
-  "source_sitemap": "main",
+  "source_sitemap": "animals",
   "images": [
-    "https://masterdxf.com/double%20doors/WEBP/A30.webp",
-    "https://masterdxf.com/door%20panel/1x/D30.webp",
-    "https://masterdxf.com/door%20panel/1x/D113.webp",
-    "https://masterdxf.com/door%20panel/1x/D10.webp",
-    "https://masterdxf.com/door%20panel/1x/D153.webp"
+    "https://masterdxf.com/animals-files/WEBP/A00007.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00034.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00067.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00012.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00073.webp"
   ],
-  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/We_Smooth.mp3",
-  "hook_text": "Searching for reliable design inspiration? Explore our growing collection of files for laser, CNC, and plasma machines.",
-  "description_facebook": "Searching for reliable design inspiration? Explore our growing collection of files for laser, CNC, and plasma machines.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/designs/majestic-peacock-wave-border-dxf-panel-for-cnc-routing\nhttps://masterdxf.com/designs/interlocking-celtic-circle-lattice-vector-file-for-decorative-cnc-panels\nhttps://masterdxf.com/designs/greek-key-border-medallion-high-privacy-accent-panel\nhttps://masterdxf.com/designs/starburst-geometric-mandala-dxf-cnc-cutting-file\nhttps://masterdxf.com/designs/modern-geometric-labyrinth-interlocking-linear-matrix-screen\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #MakeSomething #WoodDesign #Crafting #LaserCuttingHobby #CNCOperator #LaserHobby #DIYWorkshop",
-  "description_tiktok": "Searching for reliable design inspiration? Explore our growing collection of files for laser, CNC, and plasma machines.\n\nmasterdxf.com\n\n#DXF #FreeDXF #MasterDXF #WoodCraft #Metalworking",
-  "description_instagram": "Searching for reliable design inspiration? Explore our growing collection of files for laser, CNC, and plasma machines.\n\nmasterdxf.com\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #MakeSomething #WoodDesign #Crafting #LaserCuttingHobby #CNCOperator #LaserHobby #DIYWorkshop",
-  "composition": "tunnel"
+  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/sonican-lifestyle-lounge-30-seconds-575455.mp3",
+  "hook_text": "Don’t scroll past these 5 animal designs! Free DXF downloads for your laser cutter, CNC, or plasma cutter.",
+  "description_facebook": "Don’t scroll past these 5 animal designs! Free DXF downloads for your laser cutter, CNC, or plasma cutter.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/animals/roaring-fox-head-square-frame-free-dxf-download\nhttps://masterdxf.com/animals/playful-low-poly-cat-paw-up-dxf-svg\nhttps://masterdxf.com/animals/slender-profile-cat-folded-paws-dxf-vector\nhttps://masterdxf.com/animals/open-jaw-reptile-head-plasma-cut-dxf-file\nhttps://masterdxf.com/animals/tiger-face-bold-stripes-stencil-dxf-svg\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #MetalSignsDecor #Wildlife #FarmhouseDecor #OwlArt #WoodDecor #xTool #MetalFabrication",
+  "description_tiktok": "Don’t scroll past these 5 animal designs! Free DXF downloads for your laser cutter, CNC, or plasma cutter.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #SVGCutFile #Wildlife",
+  "description_instagram": "Don’t scroll past these 5 animal designs! Free DXF downloads for your laser cutter, CNC, or plasma cutter.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #MetalSignsDecor #Wildlife #FarmhouseDecor #OwlArt #WoodDecor #xTool #MetalFabrication",
+  "composition": "neon"
 }
