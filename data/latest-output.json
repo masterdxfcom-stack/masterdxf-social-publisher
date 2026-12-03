@@ -1,16 +1,16 @@
 {
-  "source_sitemap": "main",
+  "source_sitemap": "animals",
   "images": [
-    "https://masterdxf.com/door%20panel/1x/D359.webp",
-    "https://masterdxf.com/door%20panel/1x/D255.webp",
-    "https://masterdxf.com/double%20doors/WEBP/A27.webp",
-    "https://masterdxf.com/door%20panel/1x/D154.webp",
-    "https://masterdxf.com/door%20panel/1x/D87.webp"
+    "https://masterdxf.com/animals-files/WEBP/A00076.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00044.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00011.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00014.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00020.webp"
   ],
-  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/sonican-a-cappella-pop-fun-time-30-seconds-354287.mp3",
-  "hook_text": "Looking for something different to cut? Explore our collection and discover designs you may not have considered before.",
-  "description_facebook": "Looking for something different to cut? Explore our collection and discover designs you may not have considered before.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/designs/radial-bloom-corner-address-plaque-free-dxf\nhttps://masterdxf.com/designs/diamond-border-floral-medallion-dxf-panel-for-heritage-doors\nhttps://masterdxf.com/designs/stained-glass-tree-branch-dxf-panel-for-laser-cut-gates\nhttps://masterdxf.com/designs/abstract-interlocking-geometric-labyrinth-pattern\nhttps://masterdxf.com/designs/3d-optical-isometric-cube-lattice-screen-cutting-file\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #WoodProjects #CNCMachining #Workshop #DIYTools #CustomEngraving #DigitalDesign #CNCWorkshop",
-  "description_tiktok": "Looking for something different to cut? Explore our collection and discover designs you may not have considered before.\n\nmasterdxf.com\n\n#DXF #FreeDXF #MasterDXF #WoodworkingProjects #WeldingProjects",
-  "description_instagram": "Looking for something different to cut? Explore our collection and discover designs you may not have considered before.\n\nmasterdxf.com\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #WoodProjects #CNCMachining #Workshop #DIYTools #CustomEngraving #DigitalDesign #CNCWorkshop",
-  "composition": "kaleido"
+  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/sonican-dance-of-joy-30-seconds-346022.mp3",
+  "hook_text": "Eagles, wolves, owls, and more. Explore these 5 animal designs and download free DXF files for cutting.",
+  "description_facebook": "Eagles, wolves, owls, and more. Explore these 5 animal designs and download free DXF files for cutting.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/animals/ornate-flying-owl-wide-wingspan-dxf-wall-art\nhttps://masterdxf.com/animals/ornate-seahorse-spiral-tail-laser-cut-dxf\nhttps://masterdxf.com/animals/africa-map-with-safari-animals-free-dxf\nhttps://masterdxf.com/animals/songbirds-on-leafy-branch-dxf-frame-design\nhttps://masterdxf.com/animals/ornamental-mandala-cat-ringed-tail-dxf\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #BullHead #WildlifeArt #Glowforge #HomeWorkshop #CatLovers #LaserProjects #DolphinArt",
+  "description_tiktok": "Eagles, wolves, owls, and more. Explore these 5 animal designs and download free DXF files for cutting.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #DIYDecor #FreeFiles",
+  "description_instagram": "Eagles, wolves, owls, and more. Explore these 5 animal designs and download free DXF files for cutting.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #BullHead #WildlifeArt #Glowforge #HomeWorkshop #CatLovers #LaserProjects #DolphinArt",
+  "composition": "glitch"
 }
