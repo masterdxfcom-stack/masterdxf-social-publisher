@@ -1,16 +1,16 @@
 {
-  "source_sitemap": "animals",
+  "source_sitemap": "main",
   "images": [
-    "https://masterdxf.com/animals-files/WEBP/A00045.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00055.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00018.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00077.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00053.webp"
+    "https://masterdxf.com/door%20panel/1x/W6.webp",
+    "https://masterdxf.com/door%20panel/1x/D222.webp",
+    "https://masterdxf.com/door%20panel/1x/D387.webp",
+    "https://masterdxf.com/door%20panel/1x/D295.webp",
+    "https://masterdxf.com/double%20doors/WEBP/A64.webp"
   ],
-  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/Rush.mp3",
-  "hook_text": "Looking for animal designs to cut? Check out these 5 free DXF files made for laser, CNC, and plasma.",
-  "description_facebook": "Looking for animal designs to cut? Check out these 5 free DXF files made for laser, CNC, and plasma.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/animals/wolf-head-spiky-mane-free-dxf-vector\nhttps://masterdxf.com/animals/two-galloping-horses-dxf-cut-file-for-ranch-signs\nhttps://masterdxf.com/animals/black-cat-peeking-over-ledge-free-dxf-laser\nhttps://masterdxf.com/animals/panda-waving-paw-frame-free-dxf-download\nhttps://masterdxf.com/animals/wind-swept-mane-horse-stencil-dxf-panel\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #DeerHead #LionHead #CNCRouterArt #CatLovers #SVGFiles #GardenArt #HorseHead",
-  "description_tiktok": "Looking for animal designs to cut? Check out these 5 free DXF files made for laser, CNC, and plasma.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #CNCWoodArt #PandaArt",
-  "description_instagram": "Looking for animal designs to cut? Check out these 5 free DXF files made for laser, CNC, and plasma.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #DeerHead #LionHead #CNCRouterArt #CatLovers #SVGFiles #GardenArt #HorseHead",
-  "composition": "strips"
+  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/Viva_El_Sol.mp3",
+  "hook_text": "One library, countless creative possibilities. Discover designs for laser, CNC, and plasma cutting at MASTERDXF.",
+  "description_facebook": "One library, countless creative possibilities. Discover designs for laser, CNC, and plasma cutting at MASTERDXF.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/designs/symmetrical-window-pattern-for-plasma-cutting\nhttps://masterdxf.com/designs/stone-mosaic-crazy-paving-dxf-pattern-for-garden-screens\nhttps://masterdxf.com/designs/oval-dot-mesh-door-panel-free-dxf\nhttps://masterdxf.com/designs/dahlia-burst-petal-dxf-pattern-for-lush-botanical-panels\nhttps://masterdxf.com/designs/free-greek-key-oval-medallion-dxf-panel-for-cnc-doors\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #CustomMade #SmallBusiness #FreeDesigns #MetalFabrication #LaserMade #Engraving #WoodDesign",
+  "description_tiktok": "One library, countless creative possibilities. Discover designs for laser, CNC, and plasma cutting at MASTERDXF.\n\nmasterdxf.com\n\n#DXF #FreeDXF #MasterDXF #LaserEngraving #MetalworkingProjects",
+  "description_instagram": "One library, countless creative possibilities. Discover designs for laser, CNC, and plasma cutting at MASTERDXF.\n\nmasterdxf.com\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #CustomMade #SmallBusiness #FreeDesigns #MetalFabrication #LaserMade #Engraving #WoodDesign",
+  "composition": "collage"
 }
