@@ -1,16 +1,16 @@
 {
-  "source_sitemap": "animals",
+  "source_sitemap": "main",
   "images": [
-    "https://masterdxf.com/animals-files/WEBP/A00003.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00054.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00061.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00047.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00025.webp"
+    "https://masterdxf.com/double%20doors/WEBP/A8.webp",
+    "https://masterdxf.com/double%20doors/WEBP/A69.webp",
+    "https://masterdxf.com/door%20panel/1x/D117.webp",
+    "https://masterdxf.com/double%20doors/WEBP/A24.webp",
+    "https://masterdxf.com/door%20panel/1x/D110.webp"
   ],
-  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/Energy.mp3",
-  "hook_text": "Fresh animal designs for makers! Download free DXF files for your laser cutter, CNC router, or plasma table.",
-  "description_facebook": "Fresh animal designs for makers! Download free DXF files for your laser cutter, CNC router, or plasma table.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/animals/low-poly-whale-with-raised-tail-free-dxf\nhttps://masterdxf.com/animals/galloping-horse-rectangle-frame-dxf-svg\nhttps://masterdxf.com/animals/ten-small-fish-shoal-stencil-dxf-panel\nhttps://masterdxf.com/animals/grazing-zebra-bowed-head-frame-dxf-cut-file\nhttps://masterdxf.com/animals/low-poly-sitting-cat-curling-tail-dxf-vector\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #AnimalLovers #HomeDecor #VectorFiles #Makers #WildlifeArt #CNCDesigns #FreeDesigns",
-  "description_tiktok": "Fresh animal designs for makers! Download free DXF files for your laser cutter, CNC router, or plasma table.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #xTool #FreeFiles",
-  "description_instagram": "Fresh animal designs for makers! Download free DXF files for your laser cutter, CNC router, or plasma table.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #AnimalLovers #HomeDecor #VectorFiles #Makers #WildlifeArt #CNCDesigns #FreeDesigns",
-  "composition": "cards"
+  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/sonican-city-night-action-30-seconds-462687.mp3",
+  "hook_text": "Give your workshop more possibilities. Explore a diverse collection of ready-to-use designs for your cutting machine.",
+  "description_facebook": "Give your workshop more possibilities. Explore a diverse collection of ready-to-use designs for your cutting machine.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/designs/ultra-luxury-arabesque-mandala-palace-gate-file-for-heavy-cnc\nhttps://masterdxf.com/designs/quatrefoil-border-climbing-vine-dxf-panel-for-cnc-doors\nhttps://masterdxf.com/designs/abstract-falling-rain-geometric-graded-slit-matrix\nhttps://masterdxf.com/designs/fractured-crystal-circle-slat-dxf-panel-for-laser-cut-doors\nhttps://masterdxf.com/designs/elegant-aspen-birch-trees-botanical-forest-pattern\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #LaserCuttingDIY #WoodworkingTools #HandmadeBusiness #3DDesignIdeas #PlasmaCutting #MetalFabrication #CustomFabrication",
+  "description_tiktok": "Give your workshop more possibilities. Explore a diverse collection of ready-to-use designs for your cutting machine.\n\nmasterdxf.com\n\n#DXF #FreeDXF #MasterDXF #DIYWorkshop #LaserProjects",
+  "description_instagram": "Give your workshop more possibilities. Explore a diverse collection of ready-to-use designs for your cutting machine.\n\nmasterdxf.com\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #LaserCuttingDIY #WoodworkingTools #HandmadeBusiness #3DDesignIdeas #PlasmaCutting #MetalFabrication #CustomFabrication",
+  "composition": "laser"
 }
