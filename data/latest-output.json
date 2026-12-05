@@ -1,16 +1,16 @@
 {
-  "source_sitemap": "main",
+  "source_sitemap": "animals",
   "images": [
-    "https://masterdxf.com/double%20doors/WEBP/A8.webp",
-    "https://masterdxf.com/double%20doors/WEBP/A69.webp",
-    "https://masterdxf.com/door%20panel/1x/D117.webp",
-    "https://masterdxf.com/double%20doors/WEBP/A24.webp",
-    "https://masterdxf.com/door%20panel/1x/D110.webp"
+    "https://masterdxf.com/animals-files/WEBP/A00078.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00080.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00022.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00038.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00031.webp"
   ],
-  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/sonican-city-night-action-30-seconds-462687.mp3",
-  "hook_text": "Give your workshop more possibilities. Explore a diverse collection of ready-to-use designs for your cutting machine.",
-  "description_facebook": "Give your workshop more possibilities. Explore a diverse collection of ready-to-use designs for your cutting machine.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/designs/ultra-luxury-arabesque-mandala-palace-gate-file-for-heavy-cnc\nhttps://masterdxf.com/designs/quatrefoil-border-climbing-vine-dxf-panel-for-cnc-doors\nhttps://masterdxf.com/designs/abstract-falling-rain-geometric-graded-slit-matrix\nhttps://masterdxf.com/designs/fractured-crystal-circle-slat-dxf-panel-for-laser-cut-doors\nhttps://masterdxf.com/designs/elegant-aspen-birch-trees-botanical-forest-pattern\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #LaserCuttingDIY #WoodworkingTools #HandmadeBusiness #3DDesignIdeas #PlasmaCutting #MetalFabrication #CustomFabrication",
-  "description_tiktok": "Give your workshop more possibilities. Explore a diverse collection of ready-to-use designs for your cutting machine.\n\nmasterdxf.com\n\n#DXF #FreeDXF #MasterDXF #DIYWorkshop #LaserProjects",
-  "description_instagram": "Give your workshop more possibilities. Explore a diverse collection of ready-to-use designs for your cutting machine.\n\nmasterdxf.com\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #LaserCuttingDIY #WoodworkingTools #HandmadeBusiness #3DDesignIdeas #PlasmaCutting #MetalFabrication #CustomFabrication",
-  "composition": "laser"
+  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/Vibes_Allright.mp3",
+  "hook_text": "Fresh animal designs for makers! Download free DXF files for your laser cutter, CNC router, or plasma table.",
+  "description_facebook": "Fresh animal designs for makers! Download free DXF files for your laser cutter, CNC router, or plasma table.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/animals/sleeping-panda-on-log-dxf-cut-file\nhttps://masterdxf.com/animals/kitten-peeking-around-corner-paw-dxf-design\nhttps://masterdxf.com/animals/cat-in-arched-window-dxf-wall-art-design\nhttps://masterdxf.com/animals/spider-web-wing-bat-halloween-dxf\nhttps://masterdxf.com/animals/flowing-line-eagle-head-free-dxf-vector\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #CelticArt #HorseHead #WolfHead #VectorFiles #CNCDesigns #CatLovers #PlasmaCNC",
+  "description_tiktok": "Fresh animal designs for makers! Download free DXF files for your laser cutter, CNC router, or plasma table.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #AnimalStencil #CNCWallArt",
+  "description_instagram": "Fresh animal designs for makers! Download free DXF files for your laser cutter, CNC router, or plasma table.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #CelticArt #HorseHead #WolfHead #VectorFiles #CNCDesigns #CatLovers #PlasmaCNC",
+  "composition": "countdown"
 }
