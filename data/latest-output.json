@@ -1,16 +1,16 @@
 {
-  "source_sitemap": "main",
+  "source_sitemap": "animals",
   "images": [
-    "https://masterdxf.com/double%20doors/WEBP/A48.webp",
-    "https://masterdxf.com/door%20panel/1x/D95.webp",
-    "https://masterdxf.com/door%20panel/1x/D251.webp",
-    "https://masterdxf.com/door%20panel/1x/D218.webp",
-    "https://masterdxf.com/door%20panel/1x/D84.webp"
+    "https://masterdxf.com/animals-files/WEBP/A00030.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00035.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00018.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00055.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00073.webp"
   ],
-  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/sonican-classical-music-royal-30-seconds-483601.mp3",
-  "hook_text": "Explore beyond the usual patterns. Discover different categories and creative cutting designs for your next project.",
-  "description_facebook": "Explore beyond the usual patterns. Discover different categories and creative cutting designs for your next project.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/designs/moroccan-circle-trellis-medallion-dxf-panel-for-cnc-screens\nhttps://masterdxf.com/designs/abstract-mondrian-style-geometric-block-cutting-template\nhttps://masterdxf.com/designs/abstract-flower-silhouette-dxf-panel-for-minimalist-doors\nhttps://masterdxf.com/designs/octagon-medallion-grid-dxf-screen-for-decorative-doors\nhttps://masterdxf.com/designs/abstract-organic-wild-ivy-foliage-panel-cutting-file\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #CNCOperator #MetalDesign #LaserProjectsIdeas #LaserCuttingHobby #Makers #DIYCrafts #WeldingArt",
-  "description_tiktok": "Explore beyond the usual patterns. Discover different categories and creative cutting designs for your next project.\n\nmasterdxf.com\n\n#DXF #FreeDXF #MasterDXF #CNCMachine #DigitalFabrication",
-  "description_instagram": "Explore beyond the usual patterns. Discover different categories and creative cutting designs for your next project.\n\nmasterdxf.com\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #CNCOperator #MetalDesign #LaserProjectsIdeas #LaserCuttingHobby #Makers #DIYCrafts #WeldingArt",
-  "composition": "tunnel"
+  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/Love_Like_This.mp3",
+  "hook_text": "Make rustic wall decor with your CNC or plasma cutter. Download these 5 free animal DXF designs.",
+  "description_facebook": "Make rustic wall decor with your CNC or plasma cutter. Download these 5 free animal DXF designs.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/animals/eagle-head-tribal-feathers-profile-dxf-file\nhttps://masterdxf.com/animals/dog-head-floppy-ears-stencil-dxf-panel\nhttps://masterdxf.com/animals/black-cat-peeking-over-ledge-free-dxf-laser\nhttps://masterdxf.com/animals/two-galloping-horses-dxf-cut-file-for-ranch-signs\nhttps://masterdxf.com/animals/tiger-face-bold-stripes-stencil-dxf-svg\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #PandaArt #PlasmaCNC #MetalFabrication #CatLovers #Glowforge #StencilArt #WoodDecor",
+  "description_tiktok": "Make rustic wall decor with your CNC or plasma cutter. Download these 5 free animal DXF designs.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #GardenArt #CNCWallArt",
+  "description_instagram": "Make rustic wall decor with your CNC or plasma cutter. Download these 5 free animal DXF designs.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #PandaArt #PlasmaCNC #MetalFabrication #CatLovers #Glowforge #StencilArt #WoodDecor",
+  "composition": "neon"
 }
