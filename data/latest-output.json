@@ -1,16 +1,16 @@
 {
-  "source_sitemap": "animals",
+  "source_sitemap": "main",
   "images": [
-    "https://masterdxf.com/animals-files/WEBP/A00015.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00059.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00048.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00043.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00012.webp"
+    "https://masterdxf.com/double%20doors/WEBP/A48.webp",
+    "https://masterdxf.com/door%20panel/1x/D95.webp",
+    "https://masterdxf.com/door%20panel/1x/D251.webp",
+    "https://masterdxf.com/door%20panel/1x/D218.webp",
+    "https://masterdxf.com/door%20panel/1x/D84.webp"
   ],
-  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/sonican-latin-music-uplifting-30-seconds-452907.mp3",
-  "hook_text": "Animal wall art starts here. Download these 5 free DXF files for laser cutting, CNC, and plasma projects.",
-  "description_facebook": "Animal wall art starts here. Download these 5 free DXF files for laser cutting, CNC, and plasma projects.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/animals/angry-bull-head-with-horns-dxf-for-plasma\nhttps://masterdxf.com/animals/yorkshire-terrier-puppy-peeking-dxf-laser-cut\nhttps://masterdxf.com/animals/celtic-swirl-cat-round-plate-dxf-stencil\nhttps://masterdxf.com/animals/scaled-bass-fish-spiny-fin-dxf-for-fishing-decor\nhttps://masterdxf.com/animals/open-jaw-reptile-head-plasma-cut-dxf-file\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #LowPoly #WoodWallArt #PlasmaCutterProjects #SilhouetteArt #Workshop #Metalworking #CNCFiles",
-  "description_tiktok": "Animal wall art starts here. Download these 5 free DXF files for laser cutting, CNC, and plasma projects.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #WolfArt #MetalFabrication",
-  "description_instagram": "Animal wall art starts here. Download these 5 free DXF files for laser cutting, CNC, and plasma projects.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #LowPoly #WoodWallArt #PlasmaCutterProjects #SilhouetteArt #Workshop #Metalworking #CNCFiles",
-  "composition": "countdown"
+  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/sonican-classical-music-royal-30-seconds-483601.mp3",
+  "hook_text": "Explore beyond the usual patterns. Discover different categories and creative cutting designs for your next project.",
+  "description_facebook": "Explore beyond the usual patterns. Discover different categories and creative cutting designs for your next project.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/designs/moroccan-circle-trellis-medallion-dxf-panel-for-cnc-screens\nhttps://masterdxf.com/designs/abstract-mondrian-style-geometric-block-cutting-template\nhttps://masterdxf.com/designs/abstract-flower-silhouette-dxf-panel-for-minimalist-doors\nhttps://masterdxf.com/designs/octagon-medallion-grid-dxf-screen-for-decorative-doors\nhttps://masterdxf.com/designs/abstract-organic-wild-ivy-foliage-panel-cutting-file\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #CNCOperator #MetalDesign #LaserProjectsIdeas #LaserCuttingHobby #Makers #DIYCrafts #WeldingArt",
+  "description_tiktok": "Explore beyond the usual patterns. Discover different categories and creative cutting designs for your next project.\n\nmasterdxf.com\n\n#DXF #FreeDXF #MasterDXF #CNCMachine #DigitalFabrication",
+  "description_instagram": "Explore beyond the usual patterns. Discover different categories and creative cutting designs for your next project.\n\nmasterdxf.com\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #CNCOperator #MetalDesign #LaserProjectsIdeas #LaserCuttingHobby #Makers #DIYCrafts #WeldingArt",
+  "composition": "tunnel"
 }
