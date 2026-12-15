@@ -1,16 +1,16 @@
 {
-  "source_sitemap": "animals",
+  "source_sitemap": "main",
   "images": [
-    "https://masterdxf.com/animals-files/WEBP/A00001.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00041.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00031.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00004.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00081.webp"
+    "https://masterdxf.com/door%20panel/1x/D225.webp",
+    "https://masterdxf.com/door%20panel/1x/D375.webp",
+    "https://masterdxf.com/door%20panel/1x/D244.webp",
+    "https://masterdxf.com/door%20panel/1x/D124.webp",
+    "https://masterdxf.com/door%20panel/1x/D100.webp"
   ],
-  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/sonican-city-night-action-30-seconds-462687.mp3",
-  "hook_text": "Animal designs for laser, CNC, and plasma cutting. Download these 5 free DXF files and start creating.",
-  "description_facebook": "Animal designs for laser, CNC, and plasma cutting. Download these 5 free DXF files and start creating.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/animals/cute-baby-dragon-dxf-svg-cut-file-for-laser-and-cnc\nhttps://masterdxf.com/animals/low-poly-deer-head-antlers-dxf-for-wall-art\nhttps://masterdxf.com/animals/flowing-line-eagle-head-free-dxf-vector\nhttps://masterdxf.com/animals/laser-cut-owl-with-spread-wings-dxf-svg\nhttps://masterdxf.com/animals/floral-bunny-silhouette-butterflies-dxf-svg\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #CelticArt #GardenArt #xTool #CNCWoodArt #Maker #PlasmaCutter #FishingDecor",
-  "description_tiktok": "Animal designs for laser, CNC, and plasma cutting. Download these 5 free DXF files and start creating.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #LaserEngraving #WoodworkingProjects",
-  "description_instagram": "Animal designs for laser, CNC, and plasma cutting. Download these 5 free DXF files and start creating.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #CelticArt #GardenArt #xTool #CNCWoodArt #Maker #PlasmaCutter #FishingDecor",
-  "composition": "cards"
+  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/sonican-driving-success-upbeat-30-seconds-stinger-332922.mp3",
+  "hook_text": "Explore beyond the usual patterns. Discover different categories and creative cutting designs for your next project.",
+  "description_facebook": "Explore beyond the usual patterns. Discover different categories and creative cutting designs for your next project.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/designs/crossed-trellis-dxf-screen-with-leaf-accents-for-doors\nhttps://masterdxf.com/designs/triangular-hexagon-mosaic-door-panel\nhttps://masterdxf.com/designs/diamond-flower-lattice-dxf-panel-for-ornamental-room-dividers\nhttps://masterdxf.com/designs/triple-layered-flower-mandala-geometric-lattice-screen\nhttps://masterdxf.com/designs/geometric-cubist-hexagonal-escher-lattice-vector-file\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #PlasmaCuttingMachine #WoodworkingIdeas #DigitalDesign #DIYIdeas #WoodCraft #CNCProgramming #MetalFabricator",
+  "description_tiktok": "Explore beyond the usual patterns. Discover different categories and creative cutting designs for your next project.\n\nmasterdxf.com\n\n#DXF #FreeDXF #MasterDXF #CNCWoodworking #CNCWood",
+  "description_instagram": "Explore beyond the usual patterns. Discover different categories and creative cutting designs for your next project.\n\nmasterdxf.com\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #PlasmaCuttingMachine #WoodworkingIdeas #DigitalDesign #DIYIdeas #WoodCraft #CNCProgramming #MetalFabricator",
+  "composition": "laser"
 }
