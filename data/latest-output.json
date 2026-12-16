@@ -1,16 +1,16 @@
 {
-  "source_sitemap": "main",
+  "source_sitemap": "animals",
   "images": [
-    "https://masterdxf.com/door%20panel/1x/D106.webp",
-    "https://masterdxf.com/door%20panel/1x/D65.webp",
-    "https://masterdxf.com/door%20panel/1x/D301.webp",
-    "https://masterdxf.com/door%20panel/1x/D135.webp",
-    "https://masterdxf.com/door%20panel/1x/W3.webp"
+    "https://masterdxf.com/animals-files/WEBP/A00028.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00046.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00077.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00038.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00007.webp"
   ],
-  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/Rush.mp3",
-  "hook_text": "One library, countless creative possibilities. Discover designs for laser, CNC, and plasma cutting at MASTERDXF.",
-  "description_facebook": "One library, countless creative possibilities. Discover designs for laser, CNC, and plasma cutting at MASTERDXF.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/designs/symmetrical-rosette-arabesque-open-mesh-lattice\nhttps://masterdxf.com/designs/3d-optical-illusion-vortex-checkerboard-grid-cnc-template\nhttps://masterdxf.com/designs/mane-swirl-diamond-border-dxf-panel-for-equestrian-style-screens\nhttps://masterdxf.com/designs/dynamic-floating-feather-silhouette-privacy-wall-screen\nhttps://masterdxf.com/designs/decorative-square-window-panel-laser-ready\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #Makers #LaserProjectsIdeas #WoodworkingProjects #LaserEngraving #LaserEngravingProjects #PlasmaCNC #3DDesignIdeas",
-  "description_tiktok": "One library, countless creative possibilities. Discover designs for laser, CNC, and plasma cutting at MASTERDXF.\n\nmasterdxf.com\n\n#DXF #FreeDXF #MasterDXF #LaserCraft #WoodProjects",
-  "description_instagram": "One library, countless creative possibilities. Discover designs for laser, CNC, and plasma cutting at MASTERDXF.\n\nmasterdxf.com\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #Makers #LaserProjectsIdeas #WoodworkingProjects #LaserEngraving #LaserEngravingProjects #PlasmaCNC #3DDesignIdeas",
-  "composition": "tunnel"
+  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/sonican-nostalgic-acoustic-30-seconds-454844.mp3",
+  "hook_text": "More animal designs, more project ideas. Explore the free collection on MasterDXF and start cutting.",
+  "description_facebook": "More animal designs, more project ideas. Explore the free collection on MasterDXF and start cutting.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/animals/tribal-leaping-dolphin-dxf-for-metal-wall-art\nhttps://masterdxf.com/animals/tall-giraffe-patchwork-spots-dxf-in-frame\nhttps://masterdxf.com/animals/panda-waving-paw-frame-free-dxf-download\nhttps://masterdxf.com/animals/spider-web-wing-bat-halloween-dxf\nhttps://masterdxf.com/animals/roaring-fox-head-square-frame-free-dxf-download\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #HomeDecorIdeas #LaserCuttingProjects #CNCRouter #AnimalSilhouette #DolphinArt #DragonArt #EagleHead",
+  "description_tiktok": "More animal designs, more project ideas. Explore the free collection on MasterDXF and start cutting.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #LaserProjects #MetalWallDecor",
+  "description_instagram": "More animal designs, more project ideas. Explore the free collection on MasterDXF and start cutting.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #HomeDecorIdeas #LaserCuttingProjects #CNCRouter #AnimalSilhouette #DolphinArt #DragonArt #EagleHead",
+  "composition": "neon"
 }
