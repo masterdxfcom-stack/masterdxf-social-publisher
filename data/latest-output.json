@@ -1,16 +1,16 @@
 {
-  "source_sitemap": "animals",
+  "source_sitemap": "main",
   "images": [
-    "https://masterdxf.com/animals-files/WEBP/A00082.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00063.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00070.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00024.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00051.webp"
+    "https://masterdxf.com/door%20panel/1x/D339.webp",
+    "https://masterdxf.com/double%20doors/WEBP/A9.webp",
+    "https://masterdxf.com/door%20panel/1x/D235.webp",
+    "https://masterdxf.com/door%20panel/1x/D13.webp",
+    "https://masterdxf.com/double%20doors/WEBP/A54.webp"
   ],
-  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/sonican-dance-of-joy-30-seconds-346022.mp3",
-  "hook_text": "Got a laser cutter? Here are 5 animal designs you can download for free and cut today.",
-  "description_facebook": "Got a laser cutter? Here are 5 animal designs you can download for free and cut today.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/animals/faceted-bull-head-upward-horns-dxf-file\nhttps://masterdxf.com/animals/roaring-lion-head-mascot-dxf-for-plasma-cutter\nhttps://masterdxf.com/animals/songbird-on-bare-branches-frame-dxf-design\nhttps://masterdxf.com/animals/spotted-deer-buck-standing-laser-cut-dxf\nhttps://masterdxf.com/animals/black-cat-polka-dot-bow-tie-dxf-design\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #RanchDecor #LaserCuttingProjects #AnimalStencil #HomeWorkshop #AnimalWallArt #WolfArt #CraftBusiness",
-  "description_tiktok": "Got a laser cutter? Here are 5 animal designs you can download for free and cut today.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #CatArt #PlasmaCuttingDesigns",
-  "description_instagram": "Got a laser cutter? Here are 5 animal designs you can download for free and cut today.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #RanchDecor #LaserCuttingProjects #AnimalStencil #HomeWorkshop #AnimalWallArt #WolfArt #CraftBusiness",
-  "composition": "strips"
+  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/apalonbeats-phonk-tiktok-instagram-512934.mp3",
+  "hook_text": "From decorative patterns to practical metalwork designs, discover new possibilities with MASTERDXF.",
+  "description_facebook": "From decorative patterns to practical metalwork designs, discover new possibilities with MASTERDXF.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/designs/triangular-hexagon-lattice-dxf-pattern-with-node-circles\nhttps://masterdxf.com/designs/interlocking-star-polygon-islamic-mashrabiya-panel-for-cnc-cut\nhttps://masterdxf.com/designs/faceted-leaf-mosaic-dxf-panel-for-stained-glass-style-doors\nhttps://masterdxf.com/designs/islamic-star-panel-dxf-cnc-woodworking-design\nhttps://masterdxf.com/designs/abstract-radial-swirl-dxf-panel-for-laser-cut-screens\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #DigitalDesign #LaserArt #Metalworking #Maker #WoodworkingIdeas #Engraving #MetalArt",
+  "description_tiktok": "From decorative patterns to practical metalwork designs, discover new possibilities with MASTERDXF.\n\nmasterdxf.com\n\n#DXF #FreeDXF #MasterDXF #LaserCuttingArt #WeldingProjects",
+  "description_instagram": "From decorative patterns to practical metalwork designs, discover new possibilities with MASTERDXF.\n\nmasterdxf.com\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #DigitalDesign #LaserArt #Metalworking #Maker #WoodworkingIdeas #Engraving #MetalArt",
+  "composition": "collage"
 }
