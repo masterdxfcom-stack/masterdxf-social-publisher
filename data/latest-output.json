@@ -1,16 +1,16 @@
 {
-  "source_sitemap": "animals",
+  "source_sitemap": "main",
   "images": [
-    "https://masterdxf.com/animals-files/WEBP/A00074.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00027.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00083.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00039.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00025.webp"
+    "https://masterdxf.com/door%20panel/1x/D104.webp",
+    "https://masterdxf.com/door%20panel/1x/D264.webp",
+    "https://masterdxf.com/double%20doors/WEBP/A22.webp",
+    "https://masterdxf.com/door%20panel/1x/D26.webp",
+    "https://masterdxf.com/door%20panel/1x/D109.webp"
   ],
-  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/sonican-latin-music-uplifting-30-seconds-452907.mp3",
-  "hook_text": "Looking for animal designs to cut? Check out these 5 free DXF files made for laser, CNC, and plasma.",
-  "description_facebook": "Looking for animal designs to cut? Check out these 5 free DXF files made for laser, CNC, and plasma.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/animals/cardinal-bird-on-twig-stencil-dxf-download\nhttps://masterdxf.com/animals/three-dolphins-in-circle-dxf-cut-file\nhttps://masterdxf.com/animals/wolf-face-hanging-hole-dxf-for-thin-steel\nhttps://masterdxf.com/animals/sitting-fox-fluffy-tail-dxf-laser-cut-file\nhttps://masterdxf.com/animals/low-poly-sitting-cat-curling-tail-dxf-vector\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #Makers #Workshop #CNCProjects #RanchDecor #WoodDecor #FreeDesigns #WoodWallArt",
-  "description_tiktok": "Looking for animal designs to cut? Check out these 5 free DXF files made for laser, CNC, and plasma.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #MetalDesign #SilhouetteArt",
-  "description_instagram": "Looking for animal designs to cut? Check out these 5 free DXF files made for laser, CNC, and plasma.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #Makers #Workshop #CNCProjects #RanchDecor #WoodDecor #FreeDesigns #WoodWallArt",
-  "composition": "cards"
+  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/white_records-epic-background-orchestral-instrumental-music-for-short-videos-26-sec-180908.mp3",
+  "hook_text": "Looking for inspiration for your next project? Explore the MASTERDXF library and discover designs worth adding to your collection.",
+  "description_facebook": "Looking for inspiration for your next project? Explore the MASTERDXF library and discover designs worth adding to your collection.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/designs/overlapping-linear-starburst-mandala-privacy-lattice\nhttps://masterdxf.com/designs/sunburst-circle-dxf-lattice-for-bright-feature-walls\nhttps://masterdxf.com/designs/free-rose-mosaic-stained-glass-dxf-panel-for-laser-cut-doors\nhttps://masterdxf.com/designs/modern-geometric-mandala-lattice-screen-vector-file-for-laser-cutting\nhttps://masterdxf.com/designs/abstract-triangular-low-poly-shattered-glass-screen\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #LaserCuttingHobby #CustomFabrication #DIYProjects #CustomEngraving #WoodworkingIdeas #LaserEngraving #LaserCuttingMachine",
+  "description_tiktok": "Looking for inspiration for your next project? Explore the MASTERDXF library and discover designs worth adding to your collection.\n\nmasterdxf.com\n\n#DXF #FreeDXF #MasterDXF #CNCMetal #DIYCrafts",
+  "description_instagram": "Looking for inspiration for your next project? Explore the MASTERDXF library and discover designs worth adding to your collection.\n\nmasterdxf.com\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #LaserCuttingHobby #CustomFabrication #DIYProjects #CustomEngraving #WoodworkingIdeas #LaserEngraving #LaserCuttingMachine",
+  "composition": "laser"
 }
