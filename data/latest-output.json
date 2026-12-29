@@ -1,16 +1,16 @@
 {
-  "source_sitemap": "animals",
+  "source_sitemap": "main",
   "images": [
-    "https://masterdxf.com/animals-files/WEBP/A00068.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00026.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00003.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00066.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00053.webp"
+    "https://masterdxf.com/door%20panel/1x/D247.webp",
+    "https://masterdxf.com/door%20panel/1x/W7.webp",
+    "https://masterdxf.com/door%20panel/1x/D282.webp",
+    "https://masterdxf.com/door%20panel/1x/D364.webp",
+    "https://masterdxf.com/door%20panel/1x/D202.webp"
   ],
-  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/sonican-hopeful-music-healing-hearts-30-seconds-optimistic-acoustic-425294.mp3",
-  "hook_text": "Turn sheet metal into wildlife art! Download these 5 free animal DXF designs and fire up your plasma cutter.",
-  "description_facebook": "Turn sheet metal into wildlife art! Download these 5 free animal DXF designs and fire up your plasma cutter.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/animals/peeking-kitten-striped-paws-dxf-laser-file\nhttps://masterdxf.com/animals/t-rex-dinosaur-roaring-free-dxf-svg\nhttps://masterdxf.com/animals/low-poly-whale-with-raised-tail-free-dxf\nhttps://masterdxf.com/animals/triangulated-cougar-head-front-view-dxf-file\nhttps://masterdxf.com/animals/wind-swept-mane-horse-stencil-dxf-panel\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #GardenArt #StagHead #Woodworking #CabinDecor #PlasmaCuttingDesigns #DinosaurArt #PlasmaCutterProjects",
-  "description_tiktok": "Turn sheet metal into wildlife art! Download these 5 free animal DXF designs and fire up your plasma cutter.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #AnimalStencil #CelticArt",
-  "description_instagram": "Turn sheet metal into wildlife art! Download these 5 free animal DXF designs and fire up your plasma cutter.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #GardenArt #StagHead #Woodworking #CabinDecor #PlasmaCuttingDesigns #DinosaurArt #PlasmaCutterProjects",
-  "composition": "glitch"
+  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/Radio.mp3",
+  "hook_text": "Need inspiration for your next metalworking project? Browse our collection and find designs ready for your workshop.",
+  "description_facebook": "Need inspiration for your next metalworking project? Browse our collection and find designs ready for your workshop.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/designs/four-petal-cross-grid-dxf-screen-for-minimal-privacy-panels\nhttps://masterdxf.com/designs/classic-square-window-grille-cnc-design\nhttps://masterdxf.com/designs/basket-weave-block-dxf-pattern-for-structured-fence-panels\nhttps://masterdxf.com/designs/fragmented-triangle-pinwheel-free-dxf-panel\nhttps://masterdxf.com/designs/abstract-tribal-mosaic-dxf-pattern-for-artistic-screens\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #SteelFabrication #CNCWorkshop #Makers #CNCWoodworking #LaserCuttingProjects #EngravingIdeas #CNCRouterProjects",
+  "description_tiktok": "Need inspiration for your next metalworking project? Browse our collection and find designs ready for your workshop.\n\nmasterdxf.com\n\n#DXF #FreeDXF #MasterDXF #HomeShopTools #LaserCuttingDIY",
+  "description_instagram": "Need inspiration for your next metalworking project? Browse our collection and find designs ready for your workshop.\n\nmasterdxf.com\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #SteelFabrication #CNCWorkshop #Makers #CNCWoodworking #LaserCuttingProjects #EngravingIdeas #CNCRouterProjects",
+  "composition": "classic"
 }
