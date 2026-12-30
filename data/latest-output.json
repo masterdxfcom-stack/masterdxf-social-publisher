@@ -1,16 +1,16 @@
 {
-  "source_sitemap": "main",
+  "source_sitemap": "animals",
   "images": [
-    "https://masterdxf.com/door%20panel/1x/D247.webp",
-    "https://masterdxf.com/door%20panel/1x/W7.webp",
-    "https://masterdxf.com/door%20panel/1x/D282.webp",
-    "https://masterdxf.com/door%20panel/1x/D364.webp",
-    "https://masterdxf.com/door%20panel/1x/D202.webp"
+    "https://masterdxf.com/animals-files/WEBP/A00049.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00017.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00047.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00065.webp",
+    "https://masterdxf.com/animals-files/WEBP/A00027.webp"
   ],
-  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/Radio.mp3",
-  "hook_text": "Need inspiration for your next metalworking project? Browse our collection and find designs ready for your workshop.",
-  "description_facebook": "Need inspiration for your next metalworking project? Browse our collection and find designs ready for your workshop.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/designs/four-petal-cross-grid-dxf-screen-for-minimal-privacy-panels\nhttps://masterdxf.com/designs/classic-square-window-grille-cnc-design\nhttps://masterdxf.com/designs/basket-weave-block-dxf-pattern-for-structured-fence-panels\nhttps://masterdxf.com/designs/fragmented-triangle-pinwheel-free-dxf-panel\nhttps://masterdxf.com/designs/abstract-tribal-mosaic-dxf-pattern-for-artistic-screens\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #SteelFabrication #CNCWorkshop #Makers #CNCWoodworking #LaserCuttingProjects #EngravingIdeas #CNCRouterProjects",
-  "description_tiktok": "Need inspiration for your next metalworking project? Browse our collection and find designs ready for your workshop.\n\nmasterdxf.com\n\n#DXF #FreeDXF #MasterDXF #HomeShopTools #LaserCuttingDIY",
-  "description_instagram": "Need inspiration for your next metalworking project? Browse our collection and find designs ready for your workshop.\n\nmasterdxf.com\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #SteelFabrication #CNCWorkshop #Makers #CNCWoodworking #LaserCuttingProjects #EngravingIdeas #CNCRouterProjects",
-  "composition": "classic"
+  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/We_Smooth.mp3",
+  "hook_text": "Looking for cat, dog, or wildlife designs to cut? Here are 5 free DXF files to get you started.",
+  "description_facebook": "Looking for cat, dog, or wildlife designs to cut? Here are 5 free DXF files to get you started.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/animals/kaiju-dinosaur-swirl-body-dxf-laser-cut\nhttps://masterdxf.com/animals/zodiac-ram-spiral-horns-circle-dxf-cut-file\nhttps://masterdxf.com/animals/grazing-zebra-bowed-head-frame-dxf-cut-file\nhttps://masterdxf.com/animals/bald-eagle-head-facing-left-dxf-wall-art\nhttps://masterdxf.com/animals/three-dolphins-in-circle-dxf-cut-file\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #RusticDecor #GeometricArt #HomeDecor #WoodCraft #FarmhouseDecor #Metalworking #DeerHead",
+  "description_tiktok": "Looking for cat, dog, or wildlife designs to cut? Here are 5 free DXF files to get you started.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #AnimalSilhouette #Metalworking",
+  "description_instagram": "Looking for cat, dog, or wildlife designs to cut? Here are 5 free DXF files to get you started.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #RusticDecor #GeometricArt #HomeDecor #WoodCraft #FarmhouseDecor #Metalworking #DeerHead",
+  "composition": "strips"
 }
