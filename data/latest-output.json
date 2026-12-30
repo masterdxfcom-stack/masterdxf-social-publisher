@@ -1,16 +1,16 @@
 {
-  "source_sitemap": "animals",
+  "source_sitemap": "main",
   "images": [
-    "https://masterdxf.com/animals-files/WEBP/A00049.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00017.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00047.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00065.webp",
-    "https://masterdxf.com/animals-files/WEBP/A00027.webp"
+    "https://masterdxf.com/door%20panel/1x/D165.webp",
+    "https://masterdxf.com/door%20panel/1x/D252.webp",
+    "https://masterdxf.com/door%20panel/1x/D194.webp",
+    "https://masterdxf.com/door%20panel/1x/D287.webp",
+    "https://masterdxf.com/door%20panel/1x/D36.webp"
   ],
-  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/We_Smooth.mp3",
-  "hook_text": "Looking for cat, dog, or wildlife designs to cut? Here are 5 free DXF files to get you started.",
-  "description_facebook": "Looking for cat, dog, or wildlife designs to cut? Here are 5 free DXF files to get you started.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/animals/kaiju-dinosaur-swirl-body-dxf-laser-cut\nhttps://masterdxf.com/animals/zodiac-ram-spiral-horns-circle-dxf-cut-file\nhttps://masterdxf.com/animals/grazing-zebra-bowed-head-frame-dxf-cut-file\nhttps://masterdxf.com/animals/bald-eagle-head-facing-left-dxf-wall-art\nhttps://masterdxf.com/animals/three-dolphins-in-circle-dxf-cut-file\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #RusticDecor #GeometricArt #HomeDecor #WoodCraft #FarmhouseDecor #Metalworking #DeerHead",
-  "description_tiktok": "Looking for cat, dog, or wildlife designs to cut? Here are 5 free DXF files to get you started.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #AnimalSilhouette #Metalworking",
-  "description_instagram": "Looking for cat, dog, or wildlife designs to cut? Here are 5 free DXF files to get you started.\n\nmasterdxf.com\n\n#AnimalDXF #FreeDXF #MasterDXF #DXF #LaserCutting #CNC #PlasmaCutting #MetalWallArt #AnimalArt #LaserCutAnimals #RusticDecor #GeometricArt #HomeDecor #WoodCraft #FarmhouseDecor #Metalworking #DeerHead",
-  "composition": "strips"
+  "music_url": "https://raw.githubusercontent.com/masterdxfcom-stack/masterdxf-social-publisher/main/music/Runway_Pop.mp3",
+  "hook_text": "Explore a world of cutting designs, from elegant decorative patterns to detailed workshop projects. Discover MASTERDXF.",
+  "description_facebook": "Explore a world of cutting designs, from elegant decorative patterns to detailed workshop projects. Discover MASTERDXF.\n\nhttps://masterdxf.com\nhttps://masterdxf.com/designs/concentric-solid-circle-wave-scroll-lattice\nhttps://masterdxf.com/designs/diagonal-puzzle-tile-dxf-pattern-for-contemporary-screens\nhttps://masterdxf.com/designs/symmetrical-art-deco-chevron-geometric-gate\nhttps://masterdxf.com/designs/abstract-swirling-flame-leaf-dxf-panel-for-artistic-feature-doors\nhttps://masterdxf.com/designs/high-density-geometric-interlocking-maze-cnc-grid\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #WoodProjects #LaserArt #CreativeWorkshop #WoodCraft #MetalArt #FreeDesigns #HomeShop",
+  "description_tiktok": "Explore a world of cutting designs, from elegant decorative patterns to detailed workshop projects. Discover MASTERDXF.\n\nmasterdxf.com\n\n#DXF #FreeDXF #MasterDXF #CNCRouterProjects #CNCArt",
+  "description_instagram": "Explore a world of cutting designs, from elegant decorative patterns to detailed workshop projects. Discover MASTERDXF.\n\nmasterdxf.com\n\n#DXF #CNC #LaserCutting #FreeDXF #MasterDXF #CNCProjects #LaserCutter #DXFFiles #CADDesign #CNCRouter #WoodProjects #LaserArt #CreativeWorkshop #WoodCraft #MetalArt #FreeDesigns #HomeShop",
+  "composition": "collage"
 }
